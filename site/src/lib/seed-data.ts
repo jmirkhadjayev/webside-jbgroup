@@ -9,9 +9,9 @@ export const seedSettings = {
   email: 'jarkurganbuildgroup@gmail.com',
   mapQuery: '41.269669,69.324979',
   address: {
-    uz: 'Toshkent shahri, Yashnobod tumani, Do‘stobod MFY, Maxtumquli ko‘chasi, 99-uy, 25-xona',
-    ru: 'г. Ташкент, Яшнабадский район, МФЙ Дустобод, ул. Махтумкули, дом 99, офис 25',
-    en: 'Tashkent city, Yashnobod district, Do‘stobod neighborhood, Maxtumquli street, building 99, room 25',
+    uz: 'Toshkent shahri, Yashnobod tumani, Jarqo‘rg‘on MFY, Jarqo‘rg‘on ko‘chasi, 39-uy',
+    ru: 'г. Ташкент, Яшнабадский район, МФЙ Джаркурган, ул. Джаркурган, дом 39',
+    en: 'Tashkent city, Yashnobod district, Jarqo‘rg‘on neighborhood, Jarqo‘rg‘on street, building 39',
   } as L,
   hours: {
     uz: 'Du–Ju 09:00–18:00',
